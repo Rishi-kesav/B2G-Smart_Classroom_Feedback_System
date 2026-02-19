@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}Smart Classroom Feedback System - AI-SDG Hackathon{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card text-center">
+            <div class="card-body p-5">
+                <h1 class="display-4 mb-4">
+                    <i class="fas fa-graduation-cap text-primary"></i><br>
+                    Smart Classroom Feedback System
+                </h1>
+                <p class="lead mb-4">
+                    Empowering Grade 9-12 STEM Education through Anonymous Doubt Submission and Real-time Analytics
+                </p>
+                <div class="row mb-4">
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <i class="fas fa-chalkboard-teacher fa-3x text-primary mb-3"></i>
+                                <h5>For Teachers</h5>
+                                <p>Create sessions, track student doubts, and get topic-level analytics</p>
+                                <a href="/teacher" class="btn btn-primary">Get Started</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <i class="fas fa-user-graduate fa-3x text-success mb-3"></i>
+                                <h5>For Students</h5>
+                                <p>Join sessions, submit doubts anonymously, and upvote questions</p>
+                                <a href="/student" class="btn btn-success">Join Class</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alert alert-info">
+                    <h6><i class="fas fa-info-circle"></i> AI-SDG Hackathon Project</h6>
+                    <small class="text-muted">
+                        Addressing SDG 4 (Quality Education) by improving conceptual understanding and 
+                        classroom participation through technology-enabled psychological safety and data-driven insights.
+                    </small>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-body">
+                <h5 class="card-title">Key Features</h5>
+                <div class="row">
+                    <div class="col-md-4 text-center mb-3">
+                        <i class="fas fa-user-secret fa-2x text-warning mb-2"></i>
+                        <h6>Anonymous Doubts</h6>
+                        <small>Submit questions without fear of judgment</small>
+                    </div>
+                    <div class="col-md-4 text-center mb-3">
+                        <i class="fas fa-chart-line fa-2x text-info mb-2"></i>
+                        <h6>Real-time Analytics</h6>
+                        <small>Track conceptual gaps and participation</small>
+                    </div>
+                    <div class="col-md-4 text-center mb-3">
+                        <i class="fas fa-bullseye fa-2x text-danger mb-2"></i>
+                        <h6>Targeted Remediation</h6>
+                        <small>Focus on weak areas with micro-assessments</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
